@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <EditText
+        android:id="@+id/edit_exercise_name"
+        style="@style/FitTrack.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/exercise_name"
+        android:importantForAutofill="no"
+        android:inputType="textCapWords" />
+
+    <TextView
+        style="@style/FitTrack.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="6dp"
+        android:text="@string/muscle_group" />
+
+    <Spinner
+        android:id="@+id/spinner_muscle_group"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/bg_spinner"
+        android:popupBackground="@color/card_light" />
+
+    <EditText
+        android:id="@+id/edit_exercise_description"
+        style="@style/FitTrack.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="top"
+        android:hint="@string/exercise_description"
+        android:importantForAutofill="no"
+        android:inputType="textCapSentences|textMultiLine"
+        android:minLines="3"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:singleLine="false" />
+
+</LinearLayout>
